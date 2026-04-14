@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wellness Hotel Tablet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="tablet-container">
+    <header class="topbar">
+      <h1>Wellness Hotel</h1>
+      <p>Your personal comfort tablet</p>
+    </header>
+
+    <main class="dashboard">
+      <section class="welcome-card card">
+        <h2>Welcome back</h2>
+        <p>Relax, recharge, and personalise your stay.</p>
+      </section>
+
+      <section class="quick-info">
+        <div class="card small-card">
+          <h3>Room Temperature</h3>
+          <p class="big-number">22°C</p>
+        </div>
+
+        <div class="card small-card">
+          <h3>Humidity</h3>
+          <p class="big-number">48%</p>
+        </div>
+
+        <div class="card small-card">
+          <h3>Sleep Score</h3>
+          <p class="big-number">86</p>
+        </div>
+      </section>
+
+      <section class="menu-links">
+        <a href="room.html" class="menu-card card">
+          <h3>Room Stats</h3>
+          <p>Check humidity, temperature, and blinds.</p>
+        </a>
+
+        <a href="health.html" class="menu-card card">
+          <h3>Health Page</h3>
+          <p>View sleep statistics and wellness insights.</p>
+        </a>
+
+        <!-- NEW SERVICE TAB -->
+        <a href="service.html" class="menu-card card">
+          <h3>Room Service</h3>
+          <p>Request items and view towel alerts.</p>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <div class="power-container">
+    <button class="power-btn" onclick="powerOff()">Power Off</button>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>

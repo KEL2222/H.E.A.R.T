@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Room Stats</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="tablet-container">
+    <header class="topbar">
+      <h1>Room Stats</h1>
+      <a href="index.html" class="back-btn">← Back</a>
+    </header>
+
+    <main class="dashboard">
+      <section class="card stats-grid">
+        <div class="stat-box">
+          <h2>Temperature</h2>
+          <p class="big-number" id="tempValue">22°C</p>
+          <p>Comfort level: Ideal</p>
+        </div>
+
+        <div class="stat-box">
+          <h2>Humidity</h2>
+          <p class="big-number">48%</p>
+          <p>Air quality: Balanced</p>
+        </div>
+
+        <div class="stat-box">
+          <h2>Blinds</h2>
+          <p class="big-number" id="blindsValue">75%</p>
+          <p id="blindsStatus">Mostly open</p>
+        </div>
+      </section>
+
+      <section class="card controls">
+        <h2>Room Controls</h2>
+
+        <label for="temp">Set Temperature</label>
+        <input type="range" id="temp" min="16" max="28" value="22" />
+
+        <label>Adjust Blinds</label>
+        <div class="blinds-buttons">
+          <button type="button" class="blind-btn" onclick="setBlinds('open')">Open</button>
+          <button type="button" class="blind-btn" onclick="setBlinds('closed')">Closed</button>
+          <button type="button" class="blind-btn" onclick="setBlinds('custom')">Custom</button>
+        </div>
+
+        <div id="customBlindsControl" class="custom-blinds hidden">
+          <label for="blindsSlider">Custom Open Level</label>
+          <input type="range" id="blindsSlider" min="0" max="100" value="75" />
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="scripts.js"></script>
+</body>
+
+</html>
